@@ -413,5 +413,21 @@ footer{background:var(--navy);color:rgba(255,255,255,.7);padding:38px 0}
   </div>
 </footer>
 
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.17.1/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.17.1/firebase-analytics.js";
+  const firebaseConfig = {
+    apiKey: "AIzaSyCxemSHlXhONSK7rWEzolkj15M9ZQ5t6GA",
+    authDomain: "certtrack-57aa3.firebaseapp.com",
+    projectId: "certtrack-57aa3",
+    storageBucket: "certtrack-57aa3.firebasestorage.app",
+    messagingSenderId: "179442028022",
+    appId: "1:179442028022:web:41506ad0831fcd95444bd7",
+    measurementId: "G-22PPV29YQG",
+  };
+  const firebaseApp = initializeApp(firebaseConfig);
+  getAnalytics(firebaseApp);
+</script>
+
 </body>
 </html>
